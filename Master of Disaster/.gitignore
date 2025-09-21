@@ -1,0 +1,19 @@
+# Java / build
+*.class
+target/
+out/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+.gradle/
+
+
+# OS junk
+.DS_Store
+Thumbs.db
